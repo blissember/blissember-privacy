@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TableBracket — Support</title>
+<meta name="description" content="Support and frequently asked questions for TableBracket, a local tournament bracket app for iPhone and iPad.">
+<style>
+  :root{
+    color-scheme: light dark;
+    --bg:#f6f7fb; --card:#ffffff; --text:#181b23; --muted:#5f6675;
+    --line:#e3e6ee; --accent:#3b5bfd; --accent-soft:#eef1ff;
+    --radius:14px; --max:780px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0c0f16; --card:#141922; --text:#e9edf6; --muted:#9aa4b6;
+      --line:#26303e; --accent:#7c8dff; --accent-soft:#1b2440;
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font:16px/1.72 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+  a{color:var(--accent); text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:var(--max); margin:0 auto; padding:28px 22px 56px}
+  header.top{display:flex; align-items:center; justify-content:space-between; gap:16px; padding:6px 0 20px}
+  .brand{display:flex; align-items:center; gap:10px; font-weight:700; letter-spacing:.2px}
+  .mark{width:30px;height:30px;border-radius:9px;background:var(--accent-soft); color:var(--accent); display:grid; place-items:center; font-size:15px; font-weight:800}
+  nav.toplinks{display:flex; gap:16px; font-size:14px; color:var(--muted)}
+  nav.toplinks a{color:var(--muted)}
+  nav.toplinks a[aria-current="page"]{color:var(--accent); font-weight:600}
+  h1{font-size:28px; line-height:1.25; margin:10px 0 6px; letter-spacing:-.3px}
+  .sub{color:var(--muted); font-size:14px; margin:0 0 22px}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:20px 22px; margin:16px 0}
+  .quick{border-left:4px solid var(--accent)}
+  h2{font-size:19px; margin:30px 0 8px; letter-spacing:-.2px}
+  p{margin:8px 0}
+  ul,ol{margin:8px 0 8px 22px; padding:0}
+  li{margin:5px 0}
+  details{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:0; margin:10px 0; overflow:hidden}
+  details[open]{border-color:color-mix(in srgb, var(--accent) 35%, var(--line))}
+  summary{cursor:pointer; padding:14px 18px; font-weight:600; list-style:none; display:flex; gap:12px; align-items:flex-start}
+  summary::-webkit-details-marker{display:none}
+  summary::before{content:"+"; color:var(--accent); font-weight:700; width:14px; flex:0 0 14px}
+  details[open] summary::before{content:"−"}
+  .ans{padding:0 18px 16px 44px; color:var(--text)}
+  .ans p{margin:0 0 8px}
+  .ans ul{margin-top:4px}
+  .contact{background:var(--accent-soft); border:1px solid transparent}
+  .contact .mail{font-size:19px; font-weight:700; word-break:break-all}
+  .note{color:var(--muted); font-size:14px}
+  footer{margin-top:34px; padding-top:18px; border-top:1px solid var(--line); color:var(--muted); font-size:13.5px; display:flex; flex-wrap:wrap; gap:10px 22px; justify-content:space-between}
+  .eff{font-variant-numeric:tabular-nums}
+  @media (max-width:520px){
+    .wrap{padding:20px 16px 44px}
+    h1{font-size:24px}
+    .card{padding:16px 16px}
+    details summary{padding:13px 14px}
+    .ans{padding:0 14px 14px 38px}
+    header.top{flex-wrap:wrap}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div class="brand"><span class="mark" aria-hidden="true">TB</span> TableBracket</div>
+    <nav class="toplinks" aria-label="Site links">
+      <a href="./tablebracket.html">Privacy</a>
+      <a href="./tablebracket-support.html" aria-current="page">Support</a>
+    </nav>
+  </header>
+
+  <h1>Support</h1>
+  <p class="sub">Help with brackets, scores, saved tournaments, purchases, and exports.</p>
+
+  <div class="card quick">
+    <p><strong>Quick answers</strong></p>
+    <ul>
+      <li>Your tournaments are stored on your device, not in an account.</li>
+      <li>Deleting the app deletes the saved tournaments.</li>
+      <li>Restore a purchase from the <strong>Unlock</strong> tab or the <strong>About</strong> tab.</li>
+      <li>Refunds are handled by Apple at <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>.</li>
+    </ul>
+  </div>
+
+  <h2>Frequently asked questions</h2>
+
+  <details open>
+    <summary>Does TableBracket work offline?</summary>
+    <div class="ans">
+      <p>Yes. Creating tournaments, editing seeds, entering scores, and viewing brackets all work without an internet connection. The bracket content is bundled inside the app.</p>
+      <p>Purchasing Pro and restoring a previous purchase are handled by Apple's App Store, so those actions need a connection to Apple's servers.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Where is my data stored?</summary>
+    <div class="ans">
+      <p>Tournament names, team names, seeds, scores, results, settings, and templates are stored in local app storage on your device. They are not uploaded to a server and there is no account or cloud sync.</p>
+      <p>Deleting the app removes this local data. If your device has an iCloud or computer backup, the backup is managed by you and Apple; we cannot access it.</p>
+      <p>If you have unlocked Pro, use <strong>Export → JSON backup</strong> before deleting the app or switching devices.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>How do I move a tournament to another device?</summary>
+    <div class="ans">
+      <p>With Pro unlocked, export a JSON backup from the tournament's export menu, save it to Files, then import that JSON file on the other device. The import creates a new copy of the tournament.</p>
+      <p>There is no automatic sync between devices and no shared account.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>How do I restore my Pro purchase?</summary>
+    <div class="ans">
+      <p>Open the <strong>Unlock</strong> tab or the <strong>About</strong> tab and tap <strong>Restore Purchases</strong>. Sign in with the same Apple ID you used for the original purchase.</p>
+      <ul>
+        <li>“Purchases restored” means the unlock is active on this device.</li>
+        <li>“No previous purchase found on this Apple ID” means Apple found no matching purchase for the signed-in account.</li>
+        <li>“Restore failed” usually means a temporary connection or App Store issue; try again later. The app keeps the last confirmed state rather than locking you out.</li>
+      </ul>
+    </div>
+  </details>
+
+  <details>
+    <summary>How do I request a refund?</summary>
+    <div class="ans">
+      <p>All purchases are processed by Apple, so refunds are handled by Apple as well. Visit <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>, sign in with your Apple ID, find the TableBracket Pro purchase, and choose the refund option.</p>
+      <p>We cannot issue refunds directly and cannot see your payment details. If Apple approves a refund, the Pro unlock may be removed from the device after the transaction is updated.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>What is included without the Pro unlock?</summary>
+    <div class="ans">
+      <p>The base app supports single-elimination brackets with up to 8 teams and one saved tournament.</p>
+      <p>The one-time Pro unlock adds double elimination, round robin, and groups plus playoff; up to 64 teams; multiple saved tournaments; templates; history and stats; and PNG, CSV, JSON, and PDF export. It is not a subscription and does not renew.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>How do I export, print, or share a bracket?</summary>
+    <div class="ans">
+      <p>Open a tournament and choose <strong>Export</strong>. With Pro unlocked you can create a PNG image, a CSV of matches, a JSON backup, or a print-ready PDF in A4 or A3. The PDF is generated on the device and then opened in the system share sheet, where you can save it to Files, print it, or send it.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Why can't I add another team or create another tournament?</summary>
+    <div class="ans">
+      <p>The base app is limited to 8 teams, one saved tournament, and single elimination. Those limits are lifted by the one-time Pro unlock. If you already purchased Pro, use <strong>Restore Purchases</strong> on the Unlock or About tab.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Does the app collect my data or show ads?</summary>
+    <div class="ans">
+      <p>No. There is no account, no advertising, no analytics, and no tracking. Tournament data stays on your device. Purchases are processed by Apple, and we never receive your payment information. See the <a href="./tablebracket.html">Privacy Policy</a> for details.</p>
+    </div>
+  </details>
+
+  <h2>Contact us</h2>
+  <div class="card contact">
+    <p class="mail"><a href="mailto:shigechenbi@foxmail.com?subject=TableBracket%20Support">shigechenbi@foxmail.com</a></p>
+    <p class="note">Please include your device model, iOS version, and a short description of the issue. Screenshots are helpful. We aim to reply within 2 business days.</p>
+    <p class="note">For purchase or refund questions, Apple Support may be able to help faster: <a href="https://support.apple.com" rel="noopener">support.apple.com</a>.</p>
+  </div>
+
+  <footer>
+    <span>© 2026 Bliss Ember · TableBracket</span>
+    <span class="eff">Effective date: December 11, 2026</span>
+  </footer>
+
+</div>
+</body>
+</html>
